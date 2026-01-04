@@ -1,0 +1,368 @@
+﻿@model WebApp.ViewModels.FormulaViewModel
+
+<style>
+    body {
+        font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        color: #333;
+        background: #f9fafb;
+    }
+
+    .header-container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 2rem;
+    }
+
+    h2 {
+        color: #0f766e;
+        font-weight: 700;
+        font-size: 2rem;
+        margin: 0;
+    }
+
+    .btn-back {
+        background-color: #0f766e;
+        color: white;
+        padding: 0.5rem 1rem;
+        font-weight: 600;
+        border-radius: 6px;
+        border: none;
+        cursor: pointer;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        transition: background-color 0.3s ease;
+        margin-bottom: 0;
+    }
+
+        .btn-back:hover {
+            background-color: #115e59;
+        }
+
+    .form-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 1.5rem;
+        margin-bottom: 2rem;
+    }
+
+    .form-card {
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+        padding: 1rem 1.5rem;
+        display: flex;
+        flex-direction: column;
+        transition: box-shadow 0.3s ease;
+    }
+
+        .form-card:hover {
+            box-shadow: 0 12px 28px rgba(0,0,0,0.1);
+        }
+
+    label {
+        font-weight: 700;
+        color: #555;
+        margin-bottom: 0.5rem;
+        font-size: 0.9rem;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+    }
+
+    input.form-control,
+    select.form-select {
+        font-size: 1rem;
+        padding: 0.45rem 0.75rem;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        transition: border-color 0.3s ease;
+    }
+
+        input.form-control:focus,
+        select.form-select:focus {
+            border-color: #0f766e;
+            outline: none;
+            box-shadow: 0 0 8px rgba(15, 118, 110, 0.3);
+        }
+
+    input[readonly], select[readonly] {
+        background-color: #e9ecef;
+        cursor: not-allowed;
+    }
+
+    .btn-success {
+        background-color: #0f766e;
+        border: none;
+        padding: 0.5rem 1.2rem;
+        font-weight: 600;
+        border-radius: 6px;
+        transition: background-color 0.3s ease;
+    }
+
+        .btn-success:hover {
+            background-color: #115e59;
+        }
+
+    .btn-secondary {
+        background-color: #6c757d;
+        border: none;
+        padding: 0.5rem 1.2rem;
+        font-weight: 600;
+        border-radius: 6px;
+        color: white;
+        transition: background-color 0.3s ease;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+        .btn-secondary:hover {
+            background-color: #565e64;
+            color: white;
+            text-decoration: none;
+        }
+
+    .btn-outline-primary {
+        border-radius: 6px;
+        font-weight: 600;
+        padding: 0.4rem 1rem;
+        border: 2px solid #3b82f6;
+        color: #3b82f6;
+        background-color: transparent;
+        transition: background-color 0.3s ease, color 0.3s ease;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.3rem;
+    }
+
+        .btn-outline-primary:hover {
+            background-color: #3b82f6;
+            color: white;
+        }
+
+    .btn-danger {
+        border-radius: 6px;
+        padding: 0.25rem 0.5rem;
+        font-size: 1rem;
+    }
+
+    /* Tabla materiales */
+    table {
+        width: 100%;
+        border-collapse: separate;
+        border-spacing: 0 10px;
+        border-radius: 12px;
+        margin-bottom: 1rem;
+    }
+
+    thead tr {
+        background-color: #0f766e;
+        color: white;
+        border-radius: 12px;
+    }
+
+    thead th {
+        text-align: left;
+        font-weight: 600;
+        font-size: 0.9rem;
+        padding: 0.75rem 1rem;
+        border-bottom: none;
+    }
+
+    tbody tr {
+        background: #fff;
+        box-shadow: 0 4px 12px rgb(0 0 0 / 0.06);
+        border-radius: 10px;
+        transition: transform 0.15s ease-in-out;
+    }
+
+        tbody tr:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgb(0 0 0 / 0.1);
+        }
+
+    tbody td {
+        padding: 0.6rem 1rem;
+        color: #333;
+        vertical-align: middle;
+        font-size: 0.9rem;
+        border-bottom: 1px solid #e0e0e0;
+    }
+
+    .text-danger {
+        font-size: 0.85rem;
+        margin-top: 0.25rem;
+        display: block;
+    }
+</style>
+
+<div class="header-container">
+    <h2>Nueva Fórmula</h2>
+    <a asp-action="Index" class="btn-back">
+        <i class="bi bi-arrow-left"></i> Regresar
+    </a>
+</div>
+
+<form asp-action="Create" method="post" class="needs-validation" novalidate id="formulaForm">
+    <div class="form-grid">
+        <div class="form-card">
+            <label asp-for="NombreProducto"></label>
+            <input asp-for="NombreProducto" class="form-control" required />
+            <span asp-validation-for="NombreProducto" class="text-danger"></span>
+        </div>
+
+        <div class="form-card">
+            <label asp-for="CodigoProducto"></label>
+            <input asp-for="CodigoProducto" class="form-control" required />
+            <span asp-validation-for="CodigoProducto" class="text-danger"></span>
+        </div>
+
+        <div class="form-card">
+            <label asp-for="CantidadTotal"></label>
+            <input asp-for="CantidadTotal" class="form-control" type="number" step="0.01" required />
+            <span asp-validation-for="CantidadTotal" class="text-danger"></span>
+        </div>
+
+        <div class="form-card">
+            <label asp-for="UnidadMedida"></label>
+            <select asp-for="UnidadMedida" class="form-select" required>
+                <option value="">-- Seleccione unidad --</option>
+                <option value="KG">KG - Kilogramo (peso)</option>
+                <option value="G">G - Gramo (peso, para materiales pequeños o de alta precisión)</option>
+                <option value="TON">TON - Tonelada (peso, para grandes volúmenes)</option>
+                <option value="L">L - Litro (volumen, líquidos)</option>
+                <option value="ML">ML - Mililitro (volumen, líquidos en pequeñas cantidades)</option>
+                <option value="UN">UN - Unidad (cantidad, para piezas o ítems individuales)</option>
+                <option value="PAQ">PAQ - Paquete (cuando se manejan lotes empaquetados)</option>
+                <option value="CJ">CJ - Caja (lotes empaquetados)</option>
+                <option value="M">M - Metro (para materias primas en rollos o alargadas, como telas o cables)</option>
+            </select>
+            <span asp-validation-for="UnidadMedida" class="text-danger"></span>
+        </div>
+
+        <div class="form-card">
+            <label asp-for="Estado"></label>
+            <select asp-for="Estado" class="form-select" required>
+                <option value="Activo" selected>Activo</option>
+                <option value="Inactivo">Inactivo</option>
+            </select>
+            <span asp-validation-for="Estado" class="text-danger"></span>
+        </div>
+
+        <div class="form-card">
+            <label asp-for="TipoFormula"></label>
+            <input asp-for="TipoFormula" class="form-control" readonly value="Producción" />
+            <span asp-validation-for="TipoFormula" class="text-danger"></span>
+        </div>
+
+        <div class="form-card">
+            <label asp-for="FechaCreacion"></label>
+            <input asp-for="FechaCreacion" type="date" class="form-control" readonly />
+            <span asp-validation-for="FechaCreacion" class="text-danger"></span>
+        </div>
+
+        <div class="form-card">
+            <label asp-for="CreadoPor"></label>
+            <input asp-for="CreadoPor" class="form-control" readonly />
+            <span asp-validation-for="CreadoPor" class="text-danger"></span>
+        </div>
+    </div>
+
+    <hr class="my-4" />
+
+    <h4>Materiales</h4>
+
+    <table id="materialesTable" class="table table-striped table-bordered align-middle">
+        <thead class="table-dark">
+            <tr>
+                <th>Código Material</th>
+                <th>Descripción</th>
+                <th>Cantidad</th>
+                <th>Unidad Medida</th>
+                <th>Costo Unitario</th>
+                <th>Almacén</th>
+                <th>Tipo Línea</th>
+                <th style="width: 40px;"></th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <div class="mb-3">
+        <button type="button" class="btn btn-outline-primary" onclick="addMaterial()">
+            <i class="bi bi-plus-lg"></i> Agregar Material
+        </button>
+    </div>
+
+    <div class="d-flex justify-content-end gap-2 mb-4">
+        <button type="submit" class="btn btn-success">
+            Guardar
+        </button>
+        <a asp-action="Index" class="btn btn-secondary">
+            Cancelar
+        </a>
+    </div>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+
+    <script>
+        let materialIndex = 0;
+
+        function addMaterial() {
+            const row = `
+                <tr>
+                    <td><input name="Materiales[${materialIndex}].CodigoMaterial" class="form-control" required /></td>
+                    <td><input name="Materiales[${materialIndex}].DescripcionMaterial" class="form-control" required /></td>
+                    <td><input name="Materiales[${materialIndex}].Cantidad" type="number" step="0.01" class="form-control" required /></td>
+                    <td>
+                        <select name="Materiales[${materialIndex}].UnidadMedida" class="form-select" required>
+                            <option value="">-- Seleccione unidad --</option>
+                            <option value="KG">KG - Kilogramo (peso)</option>
+                            <option value="G">G - Gramo (peso, para materiales pequeños o de alta precisión)</option>
+                            <option value="TON">TON - Tonelada (peso, para grandes volúmenes)</option>
+                            <option value="L">L - Litro (volumen, líquidos)</option>
+                            <option value="ML">ML - Mililitro (volumen, líquidos en pequeñas cantidades)</option>
+                            <option value="UN">UN - Unidad (cantidad, para piezas o ítems individuales)</option>
+                            <option value="PAQ">PAQ - Paquete (cuando se manejan lotes empaquetados)</option>
+                            <option value="CJ">CJ - Caja (lotes empaquetados)</option>
+                            <option value="M">M - Metro (para materias primas en rollos o alargadas, como telas o cables)</option>
+                        </select>
+                    </td>
+                    <td><input name="Materiales[${materialIndex}].CostoUnitario" type="number" step="0.01" class="form-control" required /></td>
+                    <td>
+                        <select name="Materiales[${materialIndex}].Almacen" class="form-select" required>
+                            <option value="">-- Seleccione almacén --</option>
+                            <option value="MP">Materia Prima</option>
+                            <option value="EN">Embasado</option>
+                            <option value="PS">Producto Semiterminado</option>
+                        </select>
+                    </td>
+                    <td>
+                        <input name="Materiales[${materialIndex}].TipoLinea" class="form-control" value="Material" readonly style="background-color: #e9ecef; cursor: not-allowed;" />
+                    </td>
+                    <td>
+                        <button type="button" class="btn btn-danger btn-sm" onclick="this.closest('tr').remove()">
+                            <i class="bi bi-x-circle"></i>
+                        </button>
+                    </td>
+                </tr>
+            `;
+            document.querySelector('#materialesTable tbody').insertAdjacentHTML('beforeend', row);
+            materialIndex++;
+        }
+
+        // Validación para exigir al menos un material
+        document.getElementById('formulaForm').addEventListener('submit', function(e) {
+            const tbody = document.querySelector('#materialesTable tbody');
+            if (tbody.children.length === 0) {
+                e.preventDefault();
+                alert('Debe agregar al menos un material para continuar.');
+            }
+        });
+    </script>
+}

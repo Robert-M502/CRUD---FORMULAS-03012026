@@ -1,0 +1,205 @@
+﻿@model DtaAccess.BsnLogic.Models.Formula
+
+<style>
+    body {
+        font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        color: #333;
+        background: #f9fafb;
+    }
+
+    .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 2rem;
+    }
+
+        .header h2 {
+            font-weight: 700;
+            font-size: 2rem;
+            color: #0f766e;
+        }
+
+    .btn-back {
+        background-color: #0f766e;
+        color: white;
+        padding: 0.5rem 1rem;
+        font-weight: 600;
+        border-radius: 6px;
+        border: none;
+        cursor: pointer;
+        text-decoration: none;
+        display: flex;
+        align-items: center;
+        gap: 0.4rem;
+        transition: background-color 0.3s ease;
+    }
+
+        .btn-back:hover {
+            background-color: #115e59;
+        }
+
+    .details-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 1.5rem;
+        margin-bottom: 3rem;
+    }
+
+    .detail-card {
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+        padding: 1rem 1.5rem;
+        transition: box-shadow 0.3s ease;
+    }
+
+        .detail-card:hover {
+            box-shadow: 0 12px 28px rgba(0,0,0,0.1);
+        }
+
+    .detail-label {
+        font-weight: 700;
+        color: #555;
+        margin-bottom: 0.3rem;
+        font-size: 0.9rem;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+    }
+
+    .detail-value {
+        font-size: 1.15rem;
+        color: #111;
+        word-wrap: break-word;
+    }
+
+    .formula-name {
+        font-weight: 900;
+        font-size: 2rem;
+        color: #0f766e;
+        margin-bottom: 2rem;
+        text-align: center;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: separate;
+        border-spacing: 0 12px;
+        border-radius: 12px;
+    }
+
+    thead tr {
+        background-color: #f3f4f6;
+        border-radius: 12px;
+    }
+
+    thead th {
+        text-align: left;
+        font-weight: 600;
+        font-size: 0.9rem;
+        padding: 0.85rem 1rem;
+        color: #444;
+        border-bottom: 2px solid #ddd;
+    }
+
+    tbody tr {
+        background: #fafafa;
+        box-shadow: 0 4px 12px rgb(0 0 0 / 0.08);
+        border-radius: 10px;
+        transition: transform 0.15s ease-in-out;
+    }
+
+        tbody tr:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgb(0 0 0 / 0.12);
+        }
+
+    tbody td {
+        padding: 0.85rem 1rem;
+        color: #333;
+        vertical-align: middle;
+        font-size: 0.9rem;
+        border-bottom: 1px solid #e0e0e0;
+    }
+
+    .empty-message {
+        font-style: italic;
+        color: #777;
+        text-align: center;
+        margin-top: 3rem;
+        font-size: 1.1rem;
+    }
+</style>
+
+<div class="header">
+    <h2>Detalle de Fórmula</h2>
+    <a asp-action="Index" class="btn-back">
+        <i class="bi bi-arrow-left"></i> Regresar
+    </a>
+</div>
+
+<div class="formula-name">@Model.NombreProducto</div>
+
+<div class="details-grid">
+    <div class="detail-card">
+        <div class="detail-label">Código Producto</div>
+        <div class="detail-value">@Model.CodigoProducto</div>
+    </div>
+    <div class="detail-card">
+        <div class="detail-label">Cantidad Total</div>
+        <div class="detail-value">@Model.CantidadTotal</div>
+    </div>
+    <div class="detail-card">
+        <div class="detail-label">Unidad de Medida</div>
+        <div class="detail-value">@Model.UnidadMedida</div>
+    </div>
+    <div class="detail-card">
+        <div class="detail-label">Estado</div>
+        <div class="detail-value">@Model.Estado</div>
+    </div>
+    <div class="detail-card">
+        <div class="detail-label">Fecha de Creación</div>
+        <div class="detail-value">@Model.FechaCreacion.ToString("dd/MM/yyyy")</div>
+    </div>
+    <div class="detail-card">
+        <div class="detail-label">Creado Por</div>
+        <div class="detail-value">@Model.CreadoPor</div>
+    </div>
+</div>
+
+<h3 class="mb-3">Materiales</h3>
+
+@if (Model.FormulaMaterials != null && Model.FormulaMaterials.Any())
+{
+    <table>
+        <thead>
+            <tr>
+                <th>Código Material</th>
+                <th>Descripción</th>
+                <th>Cantidad</th>
+                <th>Unidad Medida</th>
+                <th>Costo Unitario</th>
+                <th>Almacén</th>
+                <th>Tipo Línea</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var material in Model.FormulaMaterials)
+            {
+                <tr>
+                    <td>@material.CodigoMaterial</td>
+                    <td>@material.DescripcionMaterial</td>
+                    <td>@material.Cantidad</td>
+                    <td>@material.UnidadMedida</td>
+                    <td>@material.CostoUnitario.ToString("C")</td>
+                    <td>@material.Almacen</td>
+                    <td>@material.TipoLinea</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else
+{
+    <p class="empty-message">No hay materiales asociados a esta fórmula.</p>
+}

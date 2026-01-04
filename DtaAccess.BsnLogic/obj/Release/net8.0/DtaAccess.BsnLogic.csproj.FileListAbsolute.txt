@@ -1,0 +1,14 @@
+C:\Users\rseba\OneDrive\Documents\Projects\TestArqCapas\DtaAccess.BsnLogic\bin\Release\net8.0\DtaAccess.BsnLogic.deps.json
+C:\Users\rseba\OneDrive\Documents\Projects\TestArqCapas\DtaAccess.BsnLogic\bin\Release\net8.0\DtaAccess.BsnLogic.runtimeconfig.json
+C:\Users\rseba\OneDrive\Documents\Projects\TestArqCapas\DtaAccess.BsnLogic\bin\Release\net8.0\DtaAccess.BsnLogic.dll
+C:\Users\rseba\OneDrive\Documents\Projects\TestArqCapas\DtaAccess.BsnLogic\bin\Release\net8.0\DtaAccess.BsnLogic.pdb
+C:\Users\rseba\OneDrive\Documents\Projects\TestArqCapas\DtaAccess.BsnLogic\obj\Release\net8.0\DtaAccess.BsnLogic.csproj.AssemblyReference.cache
+C:\Users\rseba\OneDrive\Documents\Projects\TestArqCapas\DtaAccess.BsnLogic\obj\Release\net8.0\DtaAccess.BsnLogic.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rseba\OneDrive\Documents\Projects\TestArqCapas\DtaAccess.BsnLogic\obj\Release\net8.0\DtaAccess.BsnLogic.AssemblyInfoInputs.cache
+C:\Users\rseba\OneDrive\Documents\Projects\TestArqCapas\DtaAccess.BsnLogic\obj\Release\net8.0\DtaAccess.BsnLogic.AssemblyInfo.cs
+C:\Users\rseba\OneDrive\Documents\Projects\TestArqCapas\DtaAccess.BsnLogic\obj\Release\net8.0\DtaAccess.BsnLogic.csproj.CoreCompileInputs.cache
+C:\Users\rseba\OneDrive\Documents\Projects\TestArqCapas\DtaAccess.BsnLogic\obj\Release\net8.0\DtaAccess.BsnLogic.dll
+C:\Users\rseba\OneDrive\Documents\Projects\TestArqCapas\DtaAccess.BsnLogic\obj\Release\net8.0\refint\DtaAccess.BsnLogic.dll
+C:\Users\rseba\OneDrive\Documents\Projects\TestArqCapas\DtaAccess.BsnLogic\obj\Release\net8.0\DtaAccess.BsnLogic.pdb
+C:\Users\rseba\OneDrive\Documents\Projects\TestArqCapas\DtaAccess.BsnLogic\obj\Release\net8.0\DtaAccess.BsnLogic.genruntimeconfig.cache
+C:\Users\rseba\OneDrive\Documents\Projects\TestArqCapas\DtaAccess.BsnLogic\obj\Release\net8.0\ref\DtaAccess.BsnLogic.dll

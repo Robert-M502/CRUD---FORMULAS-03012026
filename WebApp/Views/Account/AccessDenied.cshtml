@@ -1,0 +1,75 @@
+﻿@{
+    ViewData["Title"] = "Acceso Denegado";
+}
+
+<style>
+    .access-denied-container {
+        font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        color: #333;
+        background: #f9fafb;
+        display: flex;
+        justify-content: flex-start; 
+        align-items: center;
+        padding: 3rem 1rem 1rem 1rem; 
+    }
+
+    .access-denied-card {
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+        padding: 2rem 3rem;
+        max-width: 420px;
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    .access-denied-title {
+        font-weight: 900;
+        font-size: 2.5rem;
+        color: #dc3545;
+        margin-bottom: 1rem;
+    }
+
+    .access-denied-message {
+        font-size: 1.15rem;
+        color: #555;
+        margin-bottom: 2rem;
+    }
+
+    .btn-back {
+        background-color: #0f766e;
+        color: white;
+        padding: 0.65rem 1.4rem;
+        font-weight: 600;
+        border-radius: 6px;
+        border: none;
+        cursor: pointer;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        transition: background-color 0.3s ease;
+        font-size: 1rem;
+        justify-content: center;
+        box-shadow: 0 4px 8px rgba(15, 118, 110, 0.3);
+    }
+
+        .btn-back:hover {
+            background-color: #115e59;
+            box-shadow: 0 6px 12px rgba(15, 94, 89, 0.5);
+        }
+
+        .btn-back i {
+            font-size: 1.2rem;
+        }
+</style>
+
+<div class="access-denied-container">
+    <div class="access-denied-card">
+        <h1 class="access-denied-title">@ViewData["Title"]</h1>
+        <p class="access-denied-message">No tienes permiso para acceder a esta página.</p>
+        @* <a asp-controller="Formula" asp-action="Index" class="btn-back">
+            <i class="bi bi-arrow-left"></i> Volver al inicio
+        </a> *@
+    </div>
+</div>

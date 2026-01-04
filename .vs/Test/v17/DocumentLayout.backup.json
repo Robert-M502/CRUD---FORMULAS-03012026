@@ -1,0 +1,118 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rseba\\OneDrive\\Escritorio\\FORMULAS_03012026\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3215F6CF-A442-1C21-6AD3-94ED23F4EBA5}|WebApp\\WebApp.csproj|c:\\users\\rseba\\onedrive\\escritorio\\formulas_03012026\\webapp\\controllers\\formulacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3215F6CF-A442-1C21-6AD3-94ED23F4EBA5}|WebApp\\WebApp.csproj|solutionrelative:webapp\\controllers\\formulacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{621DC6FC-BC2A-48AC-947E-DB6427737CF6}|DtaAccess.BsnLogic\\DtaAccess.BsnLogic.csproj|c:\\users\\rseba\\onedrive\\escritorio\\formulas_03012026\\dtaaccess.bsnlogic\\interfaces\\iformulaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{621DC6FC-BC2A-48AC-947E-DB6427737CF6}|DtaAccess.BsnLogic\\DtaAccess.BsnLogic.csproj|solutionrelative:dtaaccess.bsnlogic\\interfaces\\iformulaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3215F6CF-A442-1C21-6AD3-94ED23F4EBA5}|WebApp\\WebApp.csproj|c:\\users\\rseba\\onedrive\\escritorio\\formulas_03012026\\webapp\\views\\formulas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3215F6CF-A442-1C21-6AD3-94ED23F4EBA5}|WebApp\\WebApp.csproj|solutionrelative:webapp\\views\\formulas\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{621DC6FC-BC2A-48AC-947E-DB6427737CF6}|DtaAccess.BsnLogic\\DtaAccess.BsnLogic.csproj|c:\\users\\rseba\\onedrive\\escritorio\\formulas_03012026\\dtaaccess.bsnlogic\\services\\formulaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{621DC6FC-BC2A-48AC-947E-DB6427737CF6}|DtaAccess.BsnLogic\\DtaAccess.BsnLogic.csproj|solutionrelative:dtaaccess.bsnlogic\\services\\formulaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3215F6CF-A442-1C21-6AD3-94ED23F4EBA5}|WebApp\\WebApp.csproj|c:\\users\\rseba\\onedrive\\escritorio\\formulas_03012026\\webapp\\views\\formulas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3215F6CF-A442-1C21-6AD3-94ED23F4EBA5}|WebApp\\WebApp.csproj|solutionrelative:webapp\\views\\formulas\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3215F6CF-A442-1C21-6AD3-94ED23F4EBA5}|WebApp\\WebApp.csproj|c:\\users\\rseba\\onedrive\\escritorio\\formulas_03012026\\webapp\\views\\formulas\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3215F6CF-A442-1C21-6AD3-94ED23F4EBA5}|WebApp\\WebApp.csproj|solutionrelative:webapp\\views\\formulas\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\rseba\\OneDrive\\Escritorio\\FORMULAS_03012026\\WebApp\\Views\\Formulas\\Edit.cshtml",
+              "RelativeDocumentMoniker": "WebApp\\Views\\Formulas\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\rseba\\OneDrive\\Escritorio\\FORMULAS_03012026\\WebApp\\Views\\Formulas\\Edit.cshtml",
+              "RelativeToolTip": "WebApp\\Views\\Formulas\\Edit.cshtml",
+              "ViewState": "AgIAAIQBAAAAAAAAAAAAwJgBAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-01T22:46:25.51Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormulaService.cs",
+              "DocumentMoniker": "C:\\Users\\rseba\\OneDrive\\Escritorio\\FORMULAS_03012026\\DtaAccess.BsnLogic\\Services\\FormulaService.cs",
+              "RelativeDocumentMoniker": "DtaAccess.BsnLogic\\Services\\FormulaService.cs",
+              "ToolTip": "C:\\Users\\rseba\\OneDrive\\Escritorio\\FORMULAS_03012026\\DtaAccess.BsnLogic\\Services\\FormulaService.cs",
+              "RelativeToolTip": "DtaAccess.BsnLogic\\Services\\FormulaService.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T21:33:29.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IFormulaService.cs",
+              "DocumentMoniker": "C:\\Users\\rseba\\OneDrive\\Escritorio\\FORMULAS_03012026\\DtaAccess.BsnLogic\\Interfaces\\IFormulaService.cs",
+              "RelativeDocumentMoniker": "DtaAccess.BsnLogic\\Interfaces\\IFormulaService.cs",
+              "ToolTip": "C:\\Users\\rseba\\OneDrive\\Escritorio\\FORMULAS_03012026\\DtaAccess.BsnLogic\\Interfaces\\IFormulaService.cs",
+              "RelativeToolTip": "DtaAccess.BsnLogic\\Interfaces\\IFormulaService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAwwAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T23:46:06.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\rseba\\OneDrive\\Escritorio\\FORMULAS_03012026\\WebApp\\Views\\Formulas\\Details.cshtml",
+              "RelativeDocumentMoniker": "WebApp\\Views\\Formulas\\Details.cshtml",
+              "ToolTip": "C:\\Users\\rseba\\OneDrive\\Escritorio\\FORMULAS_03012026\\WebApp\\Views\\Formulas\\Details.cshtml",
+              "RelativeToolTip": "WebApp\\Views\\Formulas\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-01T23:04:31.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\rseba\\OneDrive\\Escritorio\\FORMULAS_03012026\\WebApp\\Views\\Formulas\\Create.cshtml",
+              "RelativeDocumentMoniker": "WebApp\\Views\\Formulas\\Create.cshtml",
+              "ToolTip": "C:\\Users\\rseba\\OneDrive\\Escritorio\\FORMULAS_03012026\\WebApp\\Views\\Formulas\\Create.cshtml",
+              "RelativeToolTip": "WebApp\\Views\\Formulas\\Create.cshtml",
+              "ViewState": "AgIAAEYBAAAAAAAAAAAAwFUBAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-01T23:02:15.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormulaController.cs",
+              "DocumentMoniker": "C:\\Users\\rseba\\OneDrive\\Escritorio\\FORMULAS_03012026\\WebApp\\Controllers\\FormulaController.cs",
+              "RelativeDocumentMoniker": "WebApp\\Controllers\\FormulaController.cs",
+              "ToolTip": "C:\\Users\\rseba\\OneDrive\\Escritorio\\FORMULAS_03012026\\WebApp\\Controllers\\FormulaController.cs",
+              "RelativeToolTip": "WebApp\\Controllers\\FormulaController.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAqwHwAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T23:01:18.049Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

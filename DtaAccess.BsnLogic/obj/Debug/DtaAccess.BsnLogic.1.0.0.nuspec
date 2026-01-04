@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>DtaAccess.BsnLogic</id>
+    <version>1.0.0</version>
+    <authors>DtaAccess.BsnLogic</authors>
+    <description>Package Description</description>
+    <repository type="git" commit="96521860c4e9ffcad2b92da7850da6c6ba3ea9cc" />
+    <dependencies>
+      <group targetFramework="net9.0">
+        <dependency id="Microsoft.EntityFrameworkCore" version="9.0.8" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.EntityFrameworkCore.SqlServer" version="9.0.8" exclude="Build,Analyzers" />
+        <dependency id="Microsoft.Extensions.Identity.Core" version="9.0.8" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+  <files>
+    <file src="C:\Users\rseba\OneDrive\Desktop\Projects\TEST_FORMULA_LISTA_MATERIALES\DtaAccess.BsnLogic\bin\Debug\net9.0\DtaAccess.BsnLogic.runtimeconfig.json" target="lib\net9.0\DtaAccess.BsnLogic.runtimeconfig.json" />
+    <file src="C:\Users\rseba\OneDrive\Desktop\Projects\TEST_FORMULA_LISTA_MATERIALES\DtaAccess.BsnLogic\bin\Debug\net9.0\DtaAccess.BsnLogic.dll" target="lib\net9.0\DtaAccess.BsnLogic.dll" />
+  </files>
+</package>

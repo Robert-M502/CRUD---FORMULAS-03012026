@@ -1,0 +1,2 @@
+Scaffold-DbContext "Server=.;Database=test;Trusted_Connection=True;TrustServerCertificate=True;" Microsoft.EntityFrameworkCore.SqlServer -Context ApplicationDbContext -ContextDir Core -OutputDir Models -DataAnnotations -Force
+
